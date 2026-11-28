@@ -1,9 +1,12 @@
 package weatherGui;
 
+import javafx.geometry.Rectangle2D;
 import javafx.application.Application;
+import javafx.application.Platform;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
+import javafx.stage.Screen;
 import javafx.stage.Stage;
 import java.io.IOException;
 import java.net.URLEncoder;
@@ -20,8 +23,26 @@ public class Main extends Application {
     public void start(Stage primaryStage) throws Exception{
         Parent root = FXMLLoader.load(getClass().getResource("weatherGui.fxml"));
         primaryStage.setTitle("Weather App");
-        primaryStage.setScene(new Scene(root, 900, 600));
+        primaryStage.setScene(new Scene(root, 1280, 720));
+        primaryStage.setResizable(true);
         primaryStage.show();
+
+        appUtils.lockWindowedSize(primaryStage);
+        Platform.runLater(() -> appUtils.lockWindowedSize(primaryStage));
+        
+        primaryStage.maximizedProperty().addListener((obs, wasMax, isMax) -> {
+            if (isMax){
+                appUtils.unlockWindowBounds(primaryStage);
+                Rectangle2D bounds = Screen.getPrimary().getVisualBounds();
+                primaryStage.setX(bounds.getMinX());
+                primaryStage.setY(bounds.getMinY());
+                primaryStage.setWidth(bounds.getWidth());
+                primaryStage.setHeight(bounds.getHeight());
+
+            } else {
+               Platform.runLater(() -> appUtils.lockWindowedSize(primaryStage));
+            }
+        });
     }
 
 
@@ -32,6 +53,7 @@ public class Main extends Application {
         geocoderUtils parser = new geocoderUtils();
         weatherUtils checkWeather = new weatherUtils();
         weeklyForecast weeklyWeather = new weeklyForecast();
+        appUtils deliverForecast = new appUtils();
         
 
 
