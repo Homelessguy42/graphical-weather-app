@@ -369,7 +369,7 @@
             </HBox>
             <HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="35.0" prefWidth="200.0">
                <children>
-                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Apparent Tempurature:  N/A">
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Apparent Temperature:  N/A">
                      <font>
                         <Font size="15.0" />
                      </font>
