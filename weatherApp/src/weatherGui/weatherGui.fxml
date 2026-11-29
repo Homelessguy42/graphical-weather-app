@@ -44,17 +44,17 @@
                   <Cursor fx:constant="HAND" />
                </cursor>
                <children>
-                  <Label alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Sun">
+                  <Label id="day1" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Sun">
                      <font>
                         <Font name="System Bold" size="28.0" />
                      </font>
                   </Label>
-                  <ImageView id="day2" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView id="days1cond" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@images/Gear-icon.png" />
                      </image></ImageView>
                   <Region maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="43.0" />
-                  <Label id="day1" alignment="CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A">
+                  <Label id="day1temp" alignment="CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A">
                      <font>
                         <Font size="25.0" />
                      </font>
@@ -65,17 +65,17 @@
                   <Cursor fx:constant="HAND" />
                </cursor>
                <children>
-                  <Label alignment="TOP_CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Mon">
+                  <Label id="day2" alignment="TOP_CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Mon">
                      <font>
                         <Font name="System Bold" size="28.0" />
                      </font>
                   </Label>
-                  <ImageView id="day2" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView id="day2cond" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@images/Gear-icon.png" />
                      </image></ImageView>
                   <Region maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="43.0" />
-                  <Label id="day2" alignment="CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A" HBox.hgrow="ALWAYS">
+                  <Label id="day2temp" alignment="CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A" HBox.hgrow="ALWAYS">
                      <font>
                         <Font size="26.0" />
                      </font>
@@ -89,17 +89,17 @@
                   <Cursor fx:constant="HAND" />
                </cursor>
                <children>
-                  <Label alignment="TOP_CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Tue">
+                  <Label id="day3" alignment="TOP_CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Tue">
                      <font>
                         <Font name="System Bold" size="28.0" />
                      </font>
                   </Label>
-                  <ImageView id="day3" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView id="day3cond" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@images/Gear-icon.png" />
                      </image></ImageView>
                   <Region maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="43.0" />
-                  <Label id="day3" alignment="CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A">
+                  <Label id="day3temp" alignment="CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A">
                      <font>
                         <Font size="24.0" />
                      </font>
@@ -110,17 +110,17 @@
                   <Cursor fx:constant="HAND" />
                </cursor>
                <children>
-                  <Label alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Wed">
+                  <Label id="day4" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Wed">
                      <font>
                         <Font name="System Bold" size="28.0" />
                      </font>
                   </Label>
-                  <ImageView id="day4" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView id="day4cond" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@images/Gear-icon.png" />
                      </image></ImageView>
                   <Region maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="43.0" />
-                  <Label id="day4" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A">
+                  <Label id="day4temp" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A">
                      <font>
                         <Font size="25.0" />
                      </font>
@@ -132,17 +132,17 @@
                   <Cursor fx:constant="HAND" />
                </cursor>
                <children>
-                  <Label alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Thu">
+                  <Label id="day5" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Thu">
                      <font>
                         <Font name="System Bold" size="28.0" />
                      </font>
                   </Label>
-                  <ImageView id="day5" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView id="day5cond" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@images/Gear-icon.png" />
                      </image></ImageView>
                   <Region maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="43.0" />
-                  <Label id="day5" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A">
+                  <Label id="day5temp" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A">
                      <font>
                         <Font size="25.0" />
                      </font>
@@ -153,17 +153,17 @@
                   <Cursor fx:constant="HAND" />
                </cursor>
                <children>
-                  <Label alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Fri">
+                  <Label id="day6" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Fri">
                      <font>
                         <Font name="System Bold" size="28.0" />
                      </font>
                   </Label>
-                  <ImageView id="day6" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView id="day6cond" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@images/Gear-icon.png" />
                      </image></ImageView>
                   <Region maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="43.0" />
-                  <Label id="day6" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A">
+                  <Label id="day6temp" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A">
                      <font>
                         <Font size="25.0" />
                      </font>
@@ -174,17 +174,17 @@
                   <Cursor fx:constant="HAND" />
                </cursor>
                <children>
-                  <Label alignment="TOP_CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Sat">
+                  <Label id="day7" alignment="TOP_CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="58.0" prefWidth="64.0" text="Sat">
                      <font>
                         <Font name="System Bold" size="28.0" />
                      </font>
                   </Label>
-                  <ImageView id="day7" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView id="day7cond" fitHeight="57.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@images/Gear-icon.png" />
                      </image></ImageView>
                   <Region maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="43.0" />
-                  <Label id="day7" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A">
+                  <Label id="day7temp" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="57.0" text="N/A">
                      <font>
                         <Font size="25.0" />
                      </font>
@@ -196,7 +196,7 @@
    <bottom>
       <VBox alignment="CENTER" BorderPane.alignment="CENTER">
          <children>
-            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="32.0" prefWidth="412.0" text="48">
+            <Label id="mainTemp" alignment="CENTER" contentDisplay="CENTER" prefHeight="32.0" prefWidth="412.0" text="48/24">
                <font>
                   <Font name="System Bold" size="29.0" />
                </font>
@@ -219,103 +219,103 @@
                <children>
                   <VBox id="hour1" alignment="TOP_CENTER" layoutX="678.0" layoutY="10.0" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="0.0" prefHeight="80.0" prefWidth="72.0" styleClass="hourly-weather-vbox" stylesheets="@../stylesheets/hourly-weather-vbox.css" HBox.hgrow="ALWAYS">
                      <children>
-                        <ImageView fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView id="hour1cond" fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@images/Gear-icon.png" />
                            </image>
                         </ImageView>
-                        <Label alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="97.0" text="N/A" />
+                        <Label id="hour1temp" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="97.0" text="N/A" />
                      </children>
                   </VBox>
                   <VBox id="hour2" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="72.0" styleClass="hourly-weather-vbox" stylesheets="@../stylesheets/hourly-weather-vbox.css" HBox.hgrow="ALWAYS">
                      <children>
-                        <ImageView fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView id="hour2cond" fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@images/Gear-icon.png" />
                            </image></ImageView>
-                        <Label alignment="CENTER" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
+                        <Label id="hour2temp" alignment="CENTER" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
                      </children></VBox>
                   <VBox id="hour3" alignment="TOP_CENTER" layoutX="733.0" layoutY="10.0" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="72.0" styleClass="hourly-weather-vbox" stylesheets="@../stylesheets/hourly-weather-vbox.css" HBox.hgrow="ALWAYS">
                      <children>
-                        <ImageView fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView id="hour3cond" fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@images/Gear-icon.png" />
                            </image></ImageView>
-                        <Label alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
+                        <Label id="hour3temp" alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
                      </children></VBox>
                   <VBox id="hour4" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="72.0" styleClass="hourly-weather-vbox" stylesheets="@../stylesheets/hourly-weather-vbox.css" HBox.hgrow="ALWAYS">
                      <children>
-                        <ImageView fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView id="hour4cond" fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@images/Gear-icon.png" />
                            </image></ImageView>
-                        <Label alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
+                        <Label id="hour4temp" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
                      </children></VBox>
                   <VBox id="hour5" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="72.0" styleClass="hourly-weather-vbox" stylesheets="@../stylesheets/hourly-weather-vbox.css" HBox.hgrow="ALWAYS">
                      <children>
-                        <ImageView fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView id="hour5cond" fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@images/Gear-icon.png" />
                            </image></ImageView>
-                        <Label alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
+                        <Label id="hour5temp" alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
                      </children></VBox>
                   <VBox id="hour6" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="72.0" styleClass="hourly-weather-vbox" stylesheets="@../stylesheets/hourly-weather-vbox.css" HBox.hgrow="ALWAYS">
                      <children>
-                        <ImageView fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView id="hour6cond" fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@images/Gear-icon.png" />
                            </image></ImageView>
-                        <Label alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
+                        <Label id="hour6temp" alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
                      </children></VBox>
                   <VBox id="hour7" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="72.0" styleClass="hourly-weather-vbox" stylesheets="@../stylesheets/hourly-weather-vbox.css" HBox.hgrow="ALWAYS">
                      <children>
-                        <ImageView fitHeight="53.0" fitWidth="60.0" nodeOrientation="INHERIT" pickOnBounds="true" preserveRatio="true" VBox.vgrow="ALWAYS">
+                        <ImageView id="hour7cond" fitHeight="53.0" fitWidth="60.0" nodeOrientation="INHERIT" pickOnBounds="true" preserveRatio="true" VBox.vgrow="ALWAYS">
                            <image>
                               <Image url="@images/Gear-icon.png" />
                            </image></ImageView>
-                        <Label alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
+                        <Label id="hour7temp" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
                      </children></VBox>
                   <VBox id="hour8" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="72.0" styleClass="hourly-weather-vbox" stylesheets="@../stylesheets/hourly-weather-vbox.css" HBox.hgrow="ALWAYS">
                      <children>
-                        <ImageView fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView id="hour8cond" fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@images/Gear-icon.png" />
                            </image></ImageView>
-                        <Label alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
+                        <Label id="hour8temp" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
                      </children></VBox>
                   <VBox id="hour9" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="72.0" styleClass="hourly-weather-vbox" stylesheets="@../stylesheets/hourly-weather-vbox.css" HBox.hgrow="ALWAYS">
                      <children>
-                        <ImageView fitHeight="50.0" fitWidth="96.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView id="hour9cond" fitHeight="50.0" fitWidth="96.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@images/Gear-icon.png" />
                            </image></ImageView>
-                        <Label alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
+                        <Label id="hour9temp" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
                      </children></VBox>
                   <VBox id="hour10" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="72.0" styleClass="hourly-weather-vbox" stylesheets="@../stylesheets/hourly-weather-vbox.css" HBox.hgrow="ALWAYS">
                      <children>
-                        <ImageView fitHeight="50.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView id="hour10cond" fitHeight="50.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@images/Gear-icon.png" />
                            </image></ImageView>
-                        <Label alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
+                        <Label id="hour10temp" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
                      </children></VBox>
                   <VBox id="hour11" alignment="TOP_CENTER" layoutX="320.0" layoutY="10.0" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="72.0" styleClass="hourly-weather-vbox" stylesheets="@../stylesheets/hourly-weather-vbox.css" HBox.hgrow="ALWAYS">
                      <children>
-                        <ImageView fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView id="hour11cond" fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@images/Gear-icon.png" />
                            </image>
                         </ImageView>
-                        <Label alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
+                        <Label id="hour11temp" alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
                      </children>
                   </VBox>
                   <VBox id="hour12" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="72.0" styleClass="hourly-weather-vbox" stylesheets="@../stylesheets/hourly-weather-vbox.css" HBox.hgrow="ALWAYS">
                      <children>
-                        <ImageView fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView id="hour12cond" fitHeight="50.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@images/Gear-icon.png" />
                            </image></ImageView>
-                        <Label alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
+                        <Label id="hour12temp" alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" prefHeight="26.0" prefWidth="96.0" text="N/A" />
                      </children></VBox>
                </children>
             </HBox>
@@ -332,12 +332,12 @@
             </Label>
             <HBox prefHeight="28.0" prefWidth="297.0">
                <children>
-                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Rain: N/A in">
+                  <Text id="rainInfo" strokeType="OUTSIDE" strokeWidth="0.0" text="Rain: N/A in">
                      <font>
                         <Font size="15.0" />
                      </font>
                   </Text>
-                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Snow: N/A in." textAlignment="CENTER" textOrigin="CENTER" wrappingWidth="107.13671875">
+                  <Text id="snowInfo" strokeType="OUTSIDE" strokeWidth="0.0" text="Snow: N/A in." textAlignment="CENTER" textOrigin="CENTER" wrappingWidth="107.13671875">
                      <font>
                         <Font size="15.0" />
                      </font>
@@ -346,7 +346,7 @@
             </HBox>
             <HBox prefHeight="34.0" prefWidth="245.0">
                <children>
-                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Snow Depth: N/A in" wrappingWidth="188.6708984375">
+                  <Text id="SnowDepth" strokeType="OUTSIDE" strokeWidth="0.0" text="Snow Depth: N/A in" wrappingWidth="188.6708984375">
                      <font>
                         <Font size="15.0" />
                      </font>
@@ -355,21 +355,25 @@
             </HBox>
             <HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="35.0" prefWidth="200.0">
                <children>
-                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Total Precipitation: N/A" wrappingWidth="158.13671875">
-                     <font>
-                        <Font size="15.0" />
-                     </font>
-                  </Text>
-                  <Text strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="221.3017578125">
+                  <Text id="TotalPrecipitaition" strokeType="OUTSIDE" strokeWidth="0.0" text="Total Precipitation: N/A" wrappingWidth="158.13671875">
                      <font>
                         <Font size="15.0" />
                      </font>
                   </Text>
                </children>
             </HBox>
-            <HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="35.0" prefWidth="200.0">
+            <HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="36.0" prefWidth="200.0">
                <children>
-                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Apparent Temperature:  N/A">
+                  <Text id="apparentTemperature" strokeType="OUTSIDE" strokeWidth="0.0" text="Apparent Temperature:  N/A">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Text>
+               </children>
+            </HBox>
+            <HBox prefHeight="35.0" prefWidth="202.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Humidity Percentage 2m: N/A" wrappingWidth="202.0">
                      <font>
                         <Font size="15.0" />
                      </font>
@@ -380,6 +384,6 @@
       </VBox>
    </right>
    <center>
-      <WebView fx:id="weatherStatus" prefHeight="397.0" prefWidth="777.0" BorderPane.alignment="CENTER" />
+      <WebView id="mainWeatherIcon" fx:id="weatherStatus" prefHeight="391.0" prefWidth="777.0" BorderPane.alignment="CENTER" />
    </center>
 </BorderPane>
