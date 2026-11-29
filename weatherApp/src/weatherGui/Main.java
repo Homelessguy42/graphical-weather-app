@@ -11,6 +11,8 @@ import javafx.stage.Stage;
 import java.io.IOException;
 import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
+import java.time.LocalDate;
+import java.util.Locale;
 
 import weatherGui.geocoderUtils;
 import weatherGui.weatherUtils;
@@ -24,6 +26,10 @@ public class Main extends Application {
         Parent root = FXMLLoader.load(getClass().getResource("weatherGui.fxml"));
         primaryStage.setTitle("Weather App");
         primaryStage.setScene(new Scene(root, 1280, 720));
+
+        String weekDays[] = appUtils.getWeekDays(LocalDate.now(), Locale.US);
+        appUtils.swapDayElementByID(root, "day", weekDays);
+        System.out.println("Days labeled successfully");
         primaryStage.setResizable(true);
         primaryStage.show();
 
@@ -80,11 +86,13 @@ public class Main extends Application {
 
         checkWeather.intParamCycle(checkWeather.intWeatherVals, responseString);
 
-         checkWeather.floatParamCycle(checkWeather.floatWeatherVals, responseString);
+        checkWeather.floatParamCycle(checkWeather.floatWeatherVals, responseString);
 
-         System.out.println(responseString);
+        System.out.println(responseString);
 
-        //checkWeather.dateGrabber(responseString);
+        checkWeather.dateGrabber(responseString);
+
+
 
         //System.out.println("Day 1, Hour 0 Rain: " + weeklyWeather.days[0].hours[0].rain + " in");
        //System.out.println("Day 1, Hour 1 Rain: " + weeklyWeather.days[0].hours[3].rain + " in");
