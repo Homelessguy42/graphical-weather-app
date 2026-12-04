@@ -44,11 +44,10 @@ public final class appUtils {
         
          for (int i = 0; i < weekDays.length; i++) {
             String idSelector = fxId.startsWith("#") ? fxId  : "#" + fxId; 
-            String selector = idSelector + (i + 1) + "label";
+            String selector = idSelector + (i + 1);
             Node node = root.lookup(selector);
             if (node instanceof Label lbl){
                 lbl.setText(weekDays[i]);   
-       
             }
         }
     }
