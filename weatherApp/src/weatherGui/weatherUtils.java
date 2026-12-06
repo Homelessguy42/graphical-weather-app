@@ -7,93 +7,20 @@ import java.net.http.HttpResponse;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+
 public class weatherUtils {
 
+        //done
         public String [] intWeatherVals = {"precipitationProbability", "cloudCover" , "relativeHumidity"};
+//
+        public String [] floatWeatherVals = {"rain", "snow", "showers", "apparentTemperature", "temperature", "dewPoint", "windSpeed", "totalPrecipitation", "visibility", "snowDepth" };
 
-      String [] floatWeatherVals = {"rain", "snow", "showers", "apparentTemperature", "temperature", "dewPoint", "windSpeed", "totalPrecipitation", "visibility", "snowDepth" };
-
-
-        String currentDate = null;
         String responseString = null;
 
-       weeklyForecast myWeek = new weeklyForecast();
-
-        public String dateGrabber(String responseString){
-                String regex = "\"?daily\"?\\s*:\\s*\\{\\s*\"time\"\\s*:\\s*\\[\\s*\"(\\d{4}-\\d{2}-\\d{2})\"";
-                Matcher matcher = Pattern.compile(regex).matcher(responseString);
-                 currentDate = null;
-                if (matcher.find()){
-                         currentDate = matcher.group(1);
-                        System.out.println("This weekly starts on " + currentDate);
-                }
-                return currentDate;
-        }
+        
 
 
-        public int [] pullIntArray (String [] params, String apiParam, String responseString){
-                 String regex  = "\"?" + apiParam +"\"?\\s*:\\s*\\[\\s*([^\\]]+)\\]";
-
-                  Matcher matcher = Pattern.compile(regex).matcher(responseString);
-
-                  if (matcher.find()){
-
-                        String[] rawValues = matcher.group(1).split("\\s*,\\s*");
-                        int [] values = new int[rawValues.length];
-                        for (int i = 0; i < rawValues.length; i++) {
-                            values [i] = Integer.parseInt(rawValues[i]);
-                        }
-                        return values;
-
-                  }
-                  return new int[0];
-
-                }
-
-        public void  intParamCycle (String [] paramArray, String inputResponseString){
-
-                for (int i = 0; i < paramArray.length; i++){
-
-                       int [] intResults = pullIntArray(paramArray, paramArray[i], inputResponseString);
-
-                        }
-                 
-                }
-
-
-
-//pass parameter to get weather data on it
-        public float[] pullFloatArray( String [] params,String apiParam, String responseString){
-                String regex  = "\"?" + apiParam +"\"?\\s*:\\s*\\[\\s*([^\\]]+)\\]";
-
-                  Matcher matcher = Pattern.compile(regex).matcher(responseString);
-
-                  if (matcher.find()){
-
-                        String[] rawValues = matcher.group(1).split("\\s*,\\s*");
-                        float [] values = new float[rawValues.length];
-                        for (int i = 0; i < rawValues.length; i++) {
-                            values [i] = Float.parseFloat(rawValues[i]);
-                        }
-                        return values;
-
-                  }
-                  return new float[0];
-        }
-
-
-         public void  floatParamCycle (String [] paramArray, String inputResponseString){
-
-                for (int i = 0; i < paramArray.length; i++){
-
-                       float [] floatResults = pullFloatArray(paramArray, paramArray[i], inputResponseString);
-
-                        }
-                 
-                }
-
-
-
+        
         // Like this float[] rainValues = extractFloatArray("rain", responseString);
         //int globalIndex = 0;
 //for (int day = 0; day < 7; day++) {
@@ -102,10 +29,54 @@ public class weatherUtils {
       //  forecast.days[day].hours[hour].snow = snowValues[globalIndex];
         // forecast.days[day].hours[hour].temperature = tempValues[globalIndex];
         // globalIndex++;
-        //  PUT PARAMETERS INTO STRING ARRAY AND CYCLE TRHOUGH AND CALL THEM LIKE THAT INSTEAD OF MULTIPLE FUNCTION CALLS FOR THE SAME METHOD 
         //
         //
         //
+
+        public void populateFloatWeatherValues (String responseString, String weatherFloat, weeklyForecast forecast){
+                float[] populatedData = pullFloatArray(weatherFloat, responseString);
+                int week = Math.min(populatedData.length, 7*24);
+
+                for (int i = 0; i < week; i++) {
+                    int day = i / 24;
+                    int hour = i % 24;
+                    hourlyForecast timeSlot = forecast.days[day].hours[hour];
+                
+                switch (weatherFloat){
+                        case "rain" -> timeSlot.rain = populatedData[i];
+                        case "snow" -> timeSlot.snow = populatedData[i];
+                        case "showers" -> timeSlot.showers = populatedData[i];
+                        case "apparentTemperature" -> timeSlot.apparentTemperature = populatedData[i];
+                        case "temperature" -> timeSlot.temperature = populatedData[i];
+                        case "dewPoint" -> timeSlot.dewPoint = populatedData[i];
+                        case "windSpeed" -> timeSlot.windSpeed = populatedData[i];
+                        case "totalPrecipitation" -> timeSlot.totalPrecipitation = populatedData[i];
+                        case "snowDepth" -> timeSlot.snowDepth = populatedData[i];
+                        default -> {}
+                        }
+                }
+                
+        }
+
+        public void populateIntWeatherValues (String responseString, String weatherInt, weeklyForecast forecast){
+                int[] populatedData = pullIntArray(weatherInt, responseString);
+                int week = Math.min(populatedData.length, 7*24);
+
+                for (int i = 0; i < week; i++) {
+                    int day = i / 24;
+                    int hour = i % 24;
+                    hourlyForecast timeSlot = forecast.days[day].hours[hour];
+                
+                switch (weatherInt){
+                        case "precipitationProbabilty" -> timeSlot.precipitationProbability = populatedData[i];
+                        case "cloudCover" -> timeSlot.cloudCover = populatedData[i];
+                        case "relativeHumidity" -> timeSlot.relativeHumidity = populatedData[i];
+                        default -> {}
+                        }
+                }
+                
+        }
+
 
         //Get current date
         public String weatherChecker(Float latitude, Float longitude)throws IOException,InterruptedException {
@@ -160,7 +131,7 @@ public class weatherUtils {
         //timezone,preciptitation, showers, snow depth, visibility,
 
         //RETURN POINT: Next, sort the weather json into more manageable data sets. 
-        //TODO: TEST API CALLS IN MAIN, ORGANIZE WEATHER RESPONSE, FLESH OUT UI, COMPILE TO EXE
+        //TODO: TEST API CALLS IN MAIN, ORGANIZE WEATHER RESPONSE, COMPILE TO EXE
 
     }
 

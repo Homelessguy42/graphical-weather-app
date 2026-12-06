@@ -43,7 +43,7 @@ public class getRequest {
      //Find some pictures to depict the weather conditions 
 
         //timezone,preciptitation, showers, snow depth, visibility,
-        //TODO:  FLESH OUT UI, COMPILE TO EXE
+        //TODO: COMPILE TO EXE
 
     }
 

@@ -12,8 +12,8 @@ import java.io.IOException;
 import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
 import java.time.LocalDate;
+import java.util.Arrays;
 import java.util.Locale;
-
 import weatherGui.geocoderUtils;
 import weatherGui.weatherUtils;
 import weatherGui.weeklyForecast;
@@ -21,7 +21,11 @@ import weatherGui.weeklyForecast;
 
 public class Main extends Application {
 
+    private static final  appUtils deliverForecast = new appUtils();
+
     @Override
+
+
     public void start(Stage primaryStage) throws Exception{
         Parent root = FXMLLoader.load(getClass().getResource("weatherGui.fxml"));
         primaryStage.setTitle("Weather App");
@@ -59,7 +63,9 @@ public class Main extends Application {
         geocoderUtils parser = new geocoderUtils();
         weatherUtils checkWeather = new weatherUtils();
         weeklyForecast weeklyWeather = new weeklyForecast();
-        appUtils deliverForecast = new appUtils();
+        appUtils toolSet = new appUtils();
+        deliverForecast.currentForecast = weeklyWeather;
+        
         
 
 
@@ -76,7 +82,9 @@ public class Main extends Application {
         parser.coordinateParser(unformattedResponse);
 
         Float responseLat = parser.getLat();
-        Float responseLong = parser.getLong(); 
+        Float responseLong = parser.getLong();
+        
+
         
         System.out.println("Latitude is " + responseLat + " and " + " the Longitude is " + responseLong);
 
@@ -84,15 +92,18 @@ public class Main extends Application {
         checkWeather.weatherChecker(responseLat, responseLong);
         String responseString  =  checkWeather.getResponseString();
 
-        checkWeather.intParamCycle(checkWeather.intWeatherVals, responseString);
 
-        checkWeather.floatParamCycle(checkWeather.floatWeatherVals, responseString);
+        float[] rainValues = toolSet.pullFloatArray("rain",responseString);
+        System.out.println( "RAIN VALUES:" + Arrays.toString(rainValues));
 
         System.out.println(responseString);
 
-        checkWeather.dateGrabber(responseString);
+        toolSet.dateGrabber(responseString);
 
-
+        for (String param : checkWeather.floatWeatherVals){
+            float [] values = toolSet.pullFloatArray(param, responseString);
+            
+        }
 
         //System.out.println("Day 1, Hour 0 Rain: " + weeklyWeather.days[0].hours[0].rain + " in");
        //System.out.println("Day 1, Hour 1 Rain: " + weeklyWeather.days[0].hours[3].rain + " in");

@@ -6,14 +6,29 @@ package weatherGui;
 class hourlyForecast {
 public int hourNumber;
 
-  //This is second of tow string arrays that server a similar purpose. This array holds values that will be parsed as floats
+  // Float metrics
+
+  public float rain;
+  public float snow;
+  public float showers;
+  public float apparentTemperature;
+  public float temperature;
+  public float dewPoint;
+  public float windSpeed;
+  public float totalPrecipitation;
+  public float visibility;
+  public float snowDepth;
+
+  // int metrics
+
+  public int precipitationProbability;
+  public int cloudCover;
+  public int relativeHumidity;
 
 
     public hourlyForecast(){
       
     }
-
-
 }
 
  class dailyForecast{
